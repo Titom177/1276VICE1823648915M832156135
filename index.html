@@ -136,6 +136,7 @@ h2.title { font-size: clamp(28px, 4vw, 40px); font-weight: 800; font-style: ital
 .dlpop b { color: #fff4f9; }
 .dlpop .row { display: flex; gap: 10px; margin-top: 18px; }
 .dlpop .row .btn { flex: 1; justify-content: center; text-align: center; }
+.dlpop .dcontact { margin: 14px 0 0; font-size: 13px; }
 .dlpop .dmeta { margin-top: 12px; font-size: 12px; color: var(--dim); font-family: Consolas, monospace; }
 .verify { margin-top: 6px; font-size: 11.5px; color: var(--dim); word-break: break-all; }
 .verify code { font-family: Consolas, monospace; color: var(--muted); user-select: all; }
@@ -570,13 +571,14 @@ fetch('/api/downloads').then(function (r) { return r.ok ? r.json() : null; }).th
 <div class="dlpop" id="dlpop" role="dialog" aria-modal="true" aria-labelledby="dlpopT">
   <div class="box">
     <h3 id="dlpopT"><span class="en">Before you install</span><span class="fr">Avant d'installer</span></h3>
-    <p><span class="en">Windows may show <b>“Windows protected your PC”</b> the first time. ViceM is new and its installer isn't code-signed yet. It's safe. For any question, contact <b>ilytom17</b> on Discord.</span><span class="fr">Windows peut afficher <b>« Windows a protégé votre PC »</b> la première fois. ViceM est nouveau et son installateur n'est pas encore signé. Il est sûr. Pour toute question, contacte <b>ilytom17</b> sur Discord.</span></p>
+    <p><span class="en">Windows may show <b>“Windows protected your PC”</b> the first time. ViceM is new and its installer isn't code-signed yet. It's safe.</span><span class="fr">Windows peut afficher <b>« Windows a protégé votre PC »</b> la première fois. ViceM est nouveau et son installateur n'est pas encore signé. Il est sûr.</span></p>
     <p><span class="en">Click <b>More info</b>, then <b>Run anyway</b>.</span><span class="fr">Clique sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</span></p>
     <div class="row">
       <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.5</span><span class="fr">Télécharger ViceM v0.5</span></a>
       <button class="btn btn-ghost" id="dlpopNo" type="button"><span class="en">Cancel</span><span class="fr">Annuler</span></button>
     </div>
     <div class="dmeta">v0.5 · 121 MB · Windows 10 / 11</div>
+    <p class="dcontact"><span class="en">For any question, contact <b>ilytom17</b> on Discord.</span><span class="fr">Pour toute question, contacte <b>ilytom17</b> sur Discord.</span></p>
   </div>
 </div>
 <script>
