@@ -214,6 +214,13 @@ details p { padding: 0 22px 20px; color: var(--muted); font-size: 15px; }
 footer { margin-top: 70px; padding: 34px 0 44px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--dim); }
 footer img { height: 32px; width: auto; margin: 0 auto 12px; }
 footer p { max-width: 760px; margin: 6px auto 0; }
+.pausebar { display: none; text-align: center; padding: 12px 18px; font-size: 14px; line-height: 1.5; color: #2a0636; background: var(--grad); }
+.dl-paused .pausebar { display: block; }
+.dl-paused a.dl { opacity: .55; }
+.dl-paused .verify { display: none; }
+.dlpop .dlpaused { display: none; }
+.dlpop.paused .dlnormal { display: none; }
+.dlpop.paused .dlpaused { display: block; }
 footer .contacts { margin-top: 8px; font-size: 13px; }
 footer .contacts a { color: var(--accent-3); text-decoration: none; }
 footer .contacts a:hover { text-decoration: underline; }
@@ -262,6 +269,10 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     </div>
   </div>
 </header>
+<div class="pausebar" role="status">
+  <b><span class="en">Downloads are temporarily paused.</span><span class="fr">Les téléchargements sont temporairement suspendus.</span></b>
+  <span class="en">Some antivirus engines wrongly flag the installer. We're fixing it.</span><span class="fr">Certains antivirus signalent à tort l'installateur. Nous réglons ça.</span>
+</div>
 
 <main id="top">
   <!-- hero -->
@@ -594,6 +605,14 @@ var Music = (function () {
 </div>
 <div class="dlpop" id="dlpop" role="dialog" aria-modal="true" aria-labelledby="dlpopT">
   <div class="box">
+    <div class="dlpaused">
+      <h3><span class="en">Downloads temporarily paused</span><span class="fr">Téléchargements temporairement suspendus</span></h3>
+      <p><span class="en">Some antivirus engines on VirusTotal wrongly flag the ViceM installer. We believe these are false positives.</span><span class="fr">Certains antivirus sur VirusTotal signalent à tort l'installateur de ViceM. Nous pensons qu'il s'agit de faux positifs.</span></p>
+      <p><span class="en">To avoid damaging the app's reputation, downloads are paused until the false positives are fixed. Thank you for your patience.</span><span class="fr">Pour ne pas nuire à la réputation de l'app, les téléchargements sont suspendus jusqu'à ce que les faux positifs soient réglés. Merci de ta patience.</span></p>
+      <div class="row"><button class="btn btn-ghost" id="dlpopOk" type="button">OK</button></div>
+      <p class="dcontact"><span class="en">Questions? Write to <b>support@vicem.ca</b>.</span><span class="fr">Une question ? Écris à <b>support@vicem.ca</b>.</span></p>
+    </div>
+    <div class="dlnormal">
     <h3 id="dlpopT"><span class="en">Before you install</span><span class="fr">Avant d'installer</span></h3>
     <p><span class="en">Windows may show <b>“Windows protected your PC”</b> the first time. ViceM is new and its installer isn't code-signed yet. It's safe.</span><span class="fr">Windows peut afficher <b>« Windows a protégé votre PC »</b> la première fois. ViceM est nouveau et son installateur n'est pas encore signé. Il est sûr.</span></p>
     <p><span class="en">Click <b>More info</b>, then <b>Run anyway</b>.</span><span class="fr">Clique sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</span></p>
@@ -603,6 +622,7 @@ var Music = (function () {
     </div>
     <div class="dmeta">v0.6 · 6.5 MB · Windows 10 / 11</div>
     <p class="dcontact"><span class="en">For any question, write to <b>support@vicem.ca</b>.</span><span class="fr">Pour toute question, écris à <b>support@vicem.ca</b>.</span></p>
+    </div>
   </div>
 </div>
 <script>
@@ -626,6 +646,7 @@ var Music = (function () {
   var pop = document.getElementById('dlpop'), go = document.getElementById('dlpopGo'), no = document.getElementById('dlpopNo'), last = null;
   function open(e) { e.preventDefault(); last = document.activeElement; pop.classList.add('open'); go.focus(); }
   function close() { pop.classList.remove('open'); if (last && last.focus) last.focus(); }
+  if (true) { document.documentElement.classList.add('dl-paused'); pop.classList.add('paused'); document.getElementById('dlpopOk').addEventListener('click', function () { close(); }); }
   var links = document.querySelectorAll('a.dl');
   for (var i = 0; i < links.length; i++) links[i].addEventListener('click', open);
   no.addEventListener('click', close);

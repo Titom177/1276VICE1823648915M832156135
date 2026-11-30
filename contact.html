@@ -197,6 +197,13 @@ details p { padding: 0 22px 20px; color: var(--muted); font-size: 15px; }
 footer { margin-top: 70px; padding: 34px 0 44px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--dim); }
 footer img { height: 32px; width: auto; margin: 0 auto 12px; }
 footer p { max-width: 760px; margin: 6px auto 0; }
+.pausebar { display: none; text-align: center; padding: 12px 18px; font-size: 14px; line-height: 1.5; color: #2a0636; background: var(--grad); }
+.dl-paused .pausebar { display: block; }
+.dl-paused a.dl { opacity: .55; }
+.dl-paused .verify { display: none; }
+.dlpop .dlpaused { display: none; }
+.dlpop.paused .dlnormal { display: none; }
+.dlpop.paused .dlpaused { display: block; }
 footer .contacts { margin-top: 8px; font-size: 13px; }
 footer .contacts a { color: var(--accent-3); text-decoration: none; }
 footer .contacts a:hover { text-decoration: underline; }
