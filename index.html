@@ -26,7 +26,7 @@
 <meta name="twitter:title" content="ViceM — Server browser for GTA VI on PC">
 <meta name="twitter:description" content="ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking, with a Miami sunset look.">
 <meta name="twitter:image" content="https://vicem.ca/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vicem.ca/#site","url":"https://vicem.ca/","name":"ViceM","inLanguage":["en","fr"]},{"@type":"SoftwareApplication","@id":"https://vicem.ca/#app","name":"ViceM","url":"https://vicem.ca/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","description":"ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking, with a Miami sunset look.","image":"https://vicem.ca/og.png","downloadUrl":"https://vicem.ca/download","softwareVersion":"0.6","inLanguage":["en","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vicem.ca/#site","url":"https://vicem.ca/","name":"ViceM","inLanguage":["en","fr"]},{"@type":"SoftwareApplication","@id":"https://vicem.ca/#app","name":"ViceM","url":"https://vicem.ca/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","description":"ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking, with a Miami sunset look.","image":"https://vicem.ca/og.png","downloadUrl":"https://vicem.ca/download","softwareVersion":"0.7","inLanguage":["en","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"}}]}</script>
 <style>
 :root {
   --accent: #ff2d95; --accent-2: #ff8a3d; --accent-3: #ffd36e; --cool: #2de2e6;
@@ -220,6 +220,8 @@ footer p { max-width: 760px; margin: 6px auto 0; }
 .dl-paused .verify { display: none; }
 .dlpop .dlpaused { display: none; }
 .dlpop.paused .dlnormal { display: none; }
+.avnote { margin: 14px 0 4px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255, 200, 90, .55); background: rgba(255, 190, 60, .10); font-size: 13px; line-height: 1.55; text-align: left; }
+.avnote b { display: block; margin-bottom: 4px; color: #ffd27a; }
 .dlpop.paused .dlpaused { display: block; }
 footer .contacts { margin-top: 8px; font-size: 13px; }
 footer .contacts a { color: var(--accent-3); text-decoration: none; }
@@ -295,7 +297,7 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
       <a class="btn btn-ghost" href="#about"><span class="en">What is ViceM?</span><span class="fr">C'est quoi ViceM ?</span></a>
     </div>
     <p class="meta"><span class="en">Windows 10 / 11 (64-bit) · 6.5 MB · Free</span><span class="fr">Windows 10 / 11 (64 bits) · 6.5 MB · Gratuit</span><span id="dlc" style="display:none"> · <b id="dlcn"></b> <span class="en">downloads</span><span class="fr">téléchargements</span></span></p>
-    <p class="verify"><span class="en">SHA-256 of v0.6:</span><span class="fr">SHA-256 de la v0.6 :</span> <code>74d2ab155c2fb7e9ad6ca12b2e25958e21f63f4801f7d702233afe4709a16242</code></p>
+    <p class="verify"><span class="en">SHA-256 of v0.7:</span><span class="fr">SHA-256 de la v0.7 :</span> <code>d1056cbff1a7093626814e594a6f750cd8e83c4a048b0c1e6a4459faa426cbdb</code></p>
     <div class="shot"><img alt="ViceM" data-alt-en="The ViceM home screen" data-alt-fr="L'écran d'accueil de ViceM" src="/assets/shot-home.06c7fd0f62.jpg"></div>
   </div>
 
@@ -363,7 +365,14 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     <h2 class="title"><span class="en">What's new</span><span class="fr">Quoi de neuf</span></h2>
     <div class="notes">
       <article class="panel note">
-        <header><span class="ver">v0.6</span><span class="badge"><span class="en">Latest</span><span class="fr">Dernière</span></span></header>
+        <header><span class="ver">v0.7</span><span class="badge"><span class="en">Latest</span><span class="fr">Dernière</span></span></header>
+        <ul>
+          <li><span class="en">New installer, simpler and cleaner: fewer antivirus false alarms</span><span class="fr">Nouvel installateur, plus simple et plus propre : moins de fausses alertes d’antivirus</span></li>
+          <li><span class="en">On the first launch of v0.7, the welcome screen offers (unticked by default) to share your PC specs to help optimize ViceM. You can change your mind any time in Settings. <a href="/privacy">Privacy policy</a></span><span class="fr">Au premier lancement de la v0.7, l’écran d’accueil te propose (case décochée par défaut) de partager les specs de ton PC pour aider à optimiser ViceM. Tu peux changer d’avis en tout temps dans Paramètres. <a href="/privacy">Politique de confidentialité</a></span></li>
+        </ul>
+      </article>
+      <article class="panel note">
+        <header><span class="ver">v0.6</span></header>
         <ul>
           <li><span class="en">ViceM now runs on a much lighter engine: the installer is about 6.5 MB instead of 121 MB. Your settings are not transferred automatically, and the previous version is removed for you</span><span class="fr">ViceM fonctionne maintenant sur un moteur beaucoup plus léger : l’installateur fait environ 6,5 Mo au lieu de 121 Mo. Tes paramètres ne sont pas transférés automatiquement, et l’ancienne version est retirée pour toi</span></li>
           <li><span class="en">Mouse buttons (middle click, back, forward) can be used as keybinds</span><span class="fr">Les boutons de souris (molette, précédent, suivant) peuvent servir de touches</span></li>
@@ -616,11 +625,15 @@ var Music = (function () {
     <h3 id="dlpopT"><span class="en">Before you install</span><span class="fr">Avant d'installer</span></h3>
     <p><span class="en">Windows may show <b>“Windows protected your PC”</b> the first time. ViceM is new and its installer isn't code-signed yet. It's safe.</span><span class="fr">Windows peut afficher <b>« Windows a protégé votre PC »</b> la première fois. ViceM est nouveau et son installateur n'est pas encore signé. Il est sûr.</span></p>
     <p><span class="en">Click <b>More info</b>, then <b>Run anyway</b>.</span><span class="fr">Clique sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</span></p>
+    <div class="avnote">
+      <b><span class="en">Antivirus notice</span><span class="fr">Avis antivirus</span></b>
+      <span class="en">On VirusTotal, 1 of 68 engines (ClamAV) flags the installer with a generic name (“ChaosBotDLL”). The other 67, including Microsoft Defender, find nothing. We believe it is a false positive, most likely because ViceM is new and not code-signed yet, and we have sent it to ClamAV for review. So far, no one who installed ViceM has reported any problem.</span><span class="fr">Sur VirusTotal, 1 moteur sur 68 (ClamAV) signale l'installateur sous un nom générique (« ChaosBotDLL »). Les 67 autres, dont Microsoft Defender, ne trouvent rien. Nous pensons qu'il s'agit d'un faux positif, probablement parce que ViceM est nouveau et pas encore signé, et nous l'avons envoyé à ClamAV pour vérification. Jusqu'ici, personne ayant installé ViceM n'a signalé de problème.</span>
+    </div>
     <div class="row">
-      <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.6</span><span class="fr">Télécharger ViceM v0.6</span></a>
+      <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.7</span><span class="fr">Télécharger ViceM v0.7</span></a>
       <button class="btn btn-ghost" id="dlpopNo" type="button"><span class="en">Cancel</span><span class="fr">Annuler</span></button>
     </div>
-    <div class="dmeta">v0.6 · 6.5 MB · Windows 10 / 11</div>
+    <div class="dmeta">v0.7 · 6.5 MB · Windows 10 / 11</div>
     <p class="dcontact"><span class="en">For any question, write to <b>support@vicem.ca</b>.</span><span class="fr">Pour toute question, écris à <b>support@vicem.ca</b>.</span></p>
     </div>
   </div>
@@ -646,7 +659,7 @@ var Music = (function () {
   var pop = document.getElementById('dlpop'), go = document.getElementById('dlpopGo'), no = document.getElementById('dlpopNo'), last = null;
   function open(e) { e.preventDefault(); last = document.activeElement; pop.classList.add('open'); go.focus(); }
   function close() { pop.classList.remove('open'); if (last && last.focus) last.focus(); }
-  if (true) { document.documentElement.classList.add('dl-paused'); pop.classList.add('paused'); document.getElementById('dlpopOk').addEventListener('click', function () { close(); }); }
+  if (false) { document.documentElement.classList.add('dl-paused'); pop.classList.add('paused'); document.getElementById('dlpopOk').addEventListener('click', function () { close(); }); }
   var links = document.querySelectorAll('a.dl');
   for (var i = 0; i < links.length; i++) links[i].addEventListener('click', open);
   no.addEventListener('click', close);
