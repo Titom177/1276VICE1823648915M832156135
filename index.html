@@ -180,6 +180,14 @@ h2.title { font-size: clamp(28px, 4vw, 40px); font-weight: 800; font-style: ital
 .discord p { color: var(--muted); }
 .btn-discord { background: #5865f2; color: #fff; box-shadow: 0 8px 30px rgba(88, 101, 242, .45); }
 .btn-discord:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.supportbox { max-width: 560px; padding: 30px 26px; text-align: center; }
+.supportbox .lbl { font-size: 13px; color: var(--muted); letter-spacing: .04em; }
+.supportbox .amt { font-size: 40px; font-weight: 800; line-height: 1.15; margin: 4px 0 2px; }
+.supportbox .sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+.supportbox .why { display: block; margin-top: 14px; font-size: 13px; color: var(--muted); }
+.supportbox .why:hover { color: var(--text); }
+.btn-kofi { background: #ff5e5b; color: #fff; box-shadow: 0 8px 30px rgba(255, 94, 91, .35); }
+.btn-kofi:hover { transform: translateY(-2px); filter: brightness(1.08); }
 
 /* patch notes */
 .notes { margin-top: 30px; display: grid; gap: 18px; max-width: 860px; }
@@ -458,11 +466,25 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     </div>
   </div></section>
 
+  <!-- support -->
+  <section id="support"><div class="wrap">
+    <div class="eyebrow"><span class="en">Support</span><span class="fr">Soutien</span></div>
+    <h2 class="title"><span class="en">Help ViceM grow</span><span class="fr">Aide ViceM à grandir</span></h2>
+    <div class="panel supportbox">
+      <div class="lbl"><span class="en">Total received so far</span><span class="fr">Total reçu jusqu'ici</span></div>
+      <div class="amt"><span class="en" id="supEn">$0</span><span class="fr" id="supFr">0 $</span></div>
+      <div class="sub"><span class="en" id="supSubEn">No donations yet. The first one will be very welcome.</span><span class="fr" id="supSubFr">Aucun don pour l'instant. Le premier sera très bienvenu.</span></div>
+      <a class="btn btn-kofi" href="https://ko-fi.com/vicem" target="_blank" rel="noopener"><span class="en">Support ViceM on Ko-fi</span><span class="fr">Soutenir ViceM sur Ko-fi</span></a>
+      <a class="why" href="#faq"><span class="en">Where do donations go?</span><span class="fr">Où vont les dons ?</span></a>
+    </div>
+  </div></section>
+
   <section id="faq"><div class="wrap">
     <div class="eyebrow">FAQ</div>
     <h2 class="title"><span class="en">Questions</span><span class="fr">Questions fréquentes</span></h2>
     <div class="faq">
       <details class="panel"><summary><span class="en">Is ViceM free?</span><span class="fr">ViceM est-il gratuit ?</span></summary><p><span class="en">Yes, ViceM is free to download and use.</span><span class="fr">Oui, ViceM est gratuit à télécharger et à utiliser.</span></p></details>
+      <details class="panel"><summary><span class="en">Where do donations go?</span><span class="fr">Où vont les dons ?</span></summary><p><span class="en">ViceM is made by two people. We can cover the costs ourselves, but your help is hugely appreciated. It pays for what it costs to run and improve ViceM: the vicem.ca domain name (about $20 a year), code signing so Windows and antivirus programs trust the app (about $10 USD a month), and upgrades to our online services such as Workers, the database and APIs (about $5 to $25 USD a month as the site grows). In total, expect roughly $150 to $400 a year while ViceM stays small. If ViceM takes off, costs can climb much higher. The total received is shown on this page. Thank you for helping ViceM grow.</span><span class="fr">ViceM est fait par deux personnes. Nous pouvons couvrir les frais nous-mêmes, mais ton aide est énormément appréciée. Elle sert à payer ce que ViceM coûte à faire tourner et à améliorer : le nom de domaine vicem.ca (environ 20 $ par an), la signature du code pour que Windows et les antivirus fassent confiance à l'application (environ 10 $ US par mois), et les mises à niveau de nos services en ligne comme Workers, la base de données et les API (environ 5 à 25 $ US par mois quand le site grossit). Au total, compte environ 150 à 400 $ par an tant que ViceM reste petit. Si ViceM explose en popularité, les frais peuvent grimper beaucoup plus haut. Le total reçu est affiché sur cette page. Merci de nous aider à faire grandir ViceM.</span></p></details>
       <details class="panel"><summary><span class="en">Why does Windows warn me when I install it?</span><span class="fr">Pourquoi Windows m'avertit-il à l'installation ?</span></summary><p><span class="en">ViceM is a new app and its installer is not code-signed yet, so SmartScreen shows a warning for unknown publishers. Click "More info", then "Run anyway".</span><span class="fr">ViceM est une nouvelle application et son installateur n'est pas encore signé, donc SmartScreen affiche un avertissement pour les éditeurs inconnus. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></p></details>
       <details class="panel"><summary><span class="en">What does linking Discord do?</span><span class="fr">Que fait la liaison Discord ?</span></summary><p><span class="en">It reads your public Discord profile (name and avatar) to show it in ViceM. ViceM does not ask for your password and does not keep a login token. The optional activity status shows "Browsing servers" on your Discord profile while ViceM is open.</span><span class="fr">Elle lit ton profil Discord public (nom et avatar) pour l'afficher dans ViceM. ViceM ne demande pas ton mot de passe et ne garde aucun jeton de connexion. Le statut d'activité, optionnel, affiche « Browsing servers » sur ton profil Discord tant que ViceM est ouvert.</span></p></details>
       <details class="panel"><summary><span class="en">Which systems are supported?</span><span class="fr">Quels systèmes sont pris en charge ?</span></summary><p><span class="en">Windows 10 and 11, 64-bit.</span><span class="fr">Windows 10 et 11, 64 bits.</span></p></details>
@@ -604,6 +626,25 @@ var Music = (function () {
     if (!d) return;
     show(d.count);
     try { localStorage.setItem(KEY, JSON.stringify({ n: d.count, t: Date.now() })); } catch (e) {}
+  }).catch(function () {});
+})();
+// Total received through Ko-fi (the Worker adds up the amounts, no names). Remembered 10 minutes, like the download counter.
+(function () {
+  var KEY = 'vicem-don', TTL = 10 * 60 * 1000;
+  function set(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
+  function show(n) {
+    if (!(n > 0)) return;
+    var s = Number(n).toLocaleString();
+    set('supEn', '$' + s); set('supFr', s + ' $');
+    set('supSubEn', 'Thank you to everyone who helped.'); set('supSubFr', 'Merci à tous ceux qui nous ont aidés.');
+  }
+  var c = null; try { c = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+  if (c && typeof c.n === 'number') show(c.n);
+  if (c && typeof c.t === 'number' && Date.now() - c.t >= 0 && Date.now() - c.t < TTL) return;
+  fetch('/api/donations').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d) return;
+    show(d.total);
+    try { localStorage.setItem(KEY, JSON.stringify({ n: d.total, t: Date.now() })); } catch (e) {}
   }).catch(function () {});
 })();
 </script>
