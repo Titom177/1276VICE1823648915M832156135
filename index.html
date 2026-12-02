@@ -26,7 +26,7 @@
 <meta name="twitter:title" content="ViceM — Server browser for GTA VI on PC">
 <meta name="twitter:description" content="ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking.">
 <meta name="twitter:image" content="https://vicem.ca/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vicem.ca/#site","url":"https://vicem.ca/","name":"ViceM","inLanguage":["en","fr"]},{"@type":"SoftwareApplication","@id":"https://vicem.ca/#app","name":"ViceM","url":"https://vicem.ca/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","description":"ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking.","image":"https://vicem.ca/og.png","downloadUrl":"https://vicem.ca/download","softwareVersion":"0.7","inLanguage":["en","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vicem.ca/#site","url":"https://vicem.ca/","name":"ViceM","inLanguage":["en","fr"]},{"@type":"SoftwareApplication","@id":"https://vicem.ca/#app","name":"ViceM","url":"https://vicem.ca/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","description":"ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking.","image":"https://vicem.ca/og.png","downloadUrl":"https://vicem.ca/download","softwareVersion":"0.8","inLanguage":["en","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"}}]}</script>
 <style>
 :root {
   --accent: #ff2d95; --accent-2: #ff8a3d; --accent-3: #ffd36e; --cool: #2de2e6;
@@ -306,7 +306,7 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
       <a class="btn btn-ghost" href="#about"><span class="en">What is ViceM?</span><span class="fr">C'est quoi ViceM ?</span></a>
     </div>
     <p class="meta"><span class="en">Windows 10 / 11 (64-bit) · 6.5 MB · Free</span><span class="fr">Windows 10 / 11 (64 bits) · 6.5 MB · Gratuit</span><span id="dlc" style="display:none"> · <b id="dlcn"></b> <span class="en">downloads</span><span class="fr">téléchargements</span></span></p>
-    <p class="verify"><span class="en">SHA-256 of v0.7:</span><span class="fr">SHA-256 de la v0.7 :</span> <code>d1056cbff1a7093626814e594a6f750cd8e83c4a048b0c1e6a4459faa426cbdb</code></p>
+    <p class="verify"><span class="en">SHA-256 of v0.8:</span><span class="fr">SHA-256 de la v0.8 :</span> <code>88dd4536dc2ac78ee01a63b79d6ace80a8bdfadc22567062eafb0804e6f56e8a</code></p>
     <div class="shot"><img alt="ViceM" data-alt-en="The ViceM home screen" data-alt-fr="L'écran d'accueil de ViceM" src="/assets/shot-home.06c7fd0f62.jpg"></div>
   </div>
 
@@ -374,7 +374,14 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     <h2 class="title"><span class="en">What's new</span><span class="fr">Quoi de neuf</span></h2>
     <div class="notes">
       <article class="panel note">
-        <header><span class="ver">v0.7</span><span class="badge"><span class="en">Latest</span><span class="fr">Dernière</span></span></header>
+        <header><span class="ver">v0.8</span><span class="badge"><span class="en">Latest</span><span class="fr">Dernière</span></span></header>
+        <ul>
+          <li><span class="en">New: a warning appears when you give an action a key that another action already uses. The two actions swap their keys, and the changed row is highlighted</span><span class="fr">Nouveau : un avertissement s’affiche quand tu donnes à une action une touche déjà utilisée par une autre. Les deux actions échangent leurs touches, et la ligne touchée est mise en évidence</span></li>
+          <li><span class="en">New: "Copy logs" button in Settings &gt; About. It copies technical details and recent errors to paste in a message to support@vicem.ca. No name, game folder or account is included</span><span class="fr">Nouveau : bouton « Copier les journaux » dans Paramètres &gt; À propos. Il copie des détails techniques et les erreurs récentes à coller dans un message à support@vicem.ca. Aucun nom, dossier de jeu ni compte n’est inclus</span></li>
+        </ul>
+      </article>
+      <article class="panel note">
+        <header><span class="ver">v0.7</span></header>
         <ul>
           <li><span class="en">New installer, simpler and cleaner: fewer antivirus false alarms</span><span class="fr">Nouvel installateur, plus simple et plus propre : moins de fausses alertes d’antivirus</span></li>
           <li><span class="en">On the first launch of v0.7, the welcome screen offers (unticked by default) to share your PC specs to help optimize ViceM. You can change your mind any time in Settings. <a href="/privacy">Privacy policy</a></span><span class="fr">Au premier lancement de la v0.7, l’écran d’accueil te propose (case décochée par défaut) de partager les specs de ton PC pour aider à optimiser ViceM. Tu peux changer d’avis en tout temps dans Paramètres. <a href="/privacy">Politique de confidentialité</a></span></li>
@@ -673,10 +680,10 @@ var Music = (function () {
       <span class="en">On VirusTotal, 1 of 68 engines (ClamAV) flags the installer with a generic name (“ChaosBotDLL”). The other 67, including Microsoft Defender, find nothing. We believe it is a false positive, most likely because ViceM is new and not code-signed yet, and we have sent it to ClamAV for review. So far, no one who installed ViceM has reported any problem.</span><span class="fr">Sur VirusTotal, 1 moteur sur 68 (ClamAV) signale l'installateur sous un nom générique (« ChaosBotDLL »). Les 67 autres, dont Microsoft Defender, ne trouvent rien. Nous pensons qu'il s'agit d'un faux positif, probablement parce que ViceM est nouveau et pas encore signé, et nous l'avons envoyé à ClamAV pour vérification. Jusqu'ici, personne ayant installé ViceM n'a signalé de problème.</span>
     </div>
     <div class="row">
-      <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.7</span><span class="fr">Télécharger ViceM v0.7</span></a>
+      <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.8</span><span class="fr">Télécharger ViceM v0.8</span></a>
       <button class="btn btn-ghost" id="dlpopNo" type="button"><span class="en">Cancel</span><span class="fr">Annuler</span></button>
     </div>
-    <div class="dmeta">v0.7 · 6.5 MB · Windows 10 / 11</div>
+    <div class="dmeta">v0.8 · 6.5 MB · Windows 10 / 11</div>
     <p class="dcontact"><span class="en">For any question, write to <b>support@vicem.ca</b>.</span><span class="fr">Pour toute question, écris à <b>support@vicem.ca</b>.</span></p>
     </div>
   </div>
