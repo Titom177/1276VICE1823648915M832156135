@@ -26,7 +26,7 @@
 <meta name="twitter:title" content="ViceM — Server browser for GTA VI on PC">
 <meta name="twitter:description" content="ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking.">
 <meta name="twitter:image" content="https://vicem.ca/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vicem.ca/#site","url":"https://vicem.ca/","name":"ViceM","inLanguage":["en","fr"]},{"@type":"SoftwareApplication","@id":"https://vicem.ca/#app","name":"ViceM","url":"https://vicem.ca/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","description":"ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking.","image":"https://vicem.ca/og.png","downloadUrl":"https://vicem.ca/download","softwareVersion":"0.8","inLanguage":["en","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vicem.ca/#site","url":"https://vicem.ca/","name":"ViceM","inLanguage":["en","fr"]},{"@type":"SoftwareApplication","@id":"https://vicem.ca/#app","name":"ViceM","url":"https://vicem.ca/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","description":"ViceM is a free Windows app to browse servers for GTA VI: search, favorites, history, direct connect and Discord linking.","image":"https://vicem.ca/og.png","downloadUrl":"https://vicem.ca/download","softwareVersion":"0.9","inLanguage":["en","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"}}]}</script>
 <style>
 :root {
   --accent: #ff2d95; --accent-2: #ff8a3d; --accent-3: #ffd36e; --cool: #2de2e6;
@@ -142,7 +142,7 @@ h2.title { font-size: clamp(28px, 4vw, 40px); font-weight: 800; font-style: ital
 .verify code { font-family: Consolas, monospace; color: var(--muted); user-select: all; }
 .meta { margin-top: 16px; font-size: 13px; color: var(--dim); letter-spacing: .03em; }
 .status { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; padding: 7px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); background: rgba(255, 255, 255, .05); }
-.status i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 10px var(--accent-2); animation: blink 2s ease-in-out infinite; }
+.status i { width: 8px; height: 8px; border-radius: 50%; background: #ffd36e; box-shadow: 0 0 10px #ffd36e; animation: blink 2s ease-in-out infinite; }
 @keyframes blink { 50% { opacity: .35; } }
 .shot { margin: 54px auto 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line-strong); box-shadow: 0 30px 90px rgba(10, 0, 25, .7), 0 0 80px rgba(255, 45, 149, .18); }
 
@@ -288,15 +288,15 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
 <main id="top">
   <!-- hero -->
   <div class="wrap hero">
-    <div class="status"><i></i><span class="en">Waiting for GTA VI on PC</span><span class="fr">En attente de GTA VI sur PC</span></div>
+    <div class="status"><i></i><span class="en">Some GTA VI builds are available (be careful)</span><span class="fr">Certaines versions de GTA VI sont disponibles (fais attention)</span></div>
     <div class="logo-anim logo-hero"><img class="logo" alt="ViceM" src="/assets/logo.954264a734.webp"><i class="sp s1"><b></b></i><i class="sp s2"><b></b></i><i class="sp s3"><b></b></i></div>
     <h1>
       <span class="en">The server browser for <span class="hl">GTA VI</span>.</span>
       <span class="fr">Le navigateur de serveurs pour <span class="hl">GTA VI</span>.</span>
     </h1>
     <p class="lead">
-      <span class="en">Browse servers, save your favorites and jump in with friends. ViceM is a server browser app built for GTA VI, ready for the day the game lands on PC.</span>
-      <span class="fr">Parcours les serveurs, garde tes favoris et rejoins tes amis. ViceM est une application de navigateur de serveurs conçue pour GTA VI, prête pour le jour où le jeu arrive sur PC.</span>
+      <span class="en">Browse servers, save your favorites and jump in with friends. ViceM is a server browser app built for GTA VI, ready for when servers go live.</span>
+      <span class="fr">Parcours les serveurs, garde tes favoris et rejoins tes amis. ViceM est une application de navigateur de serveurs conçue pour GTA VI, prête pour l'arrivée des serveurs.</span>
     </p>
     <div class="cta">
       <a class="btn btn-primary dl" href="/download">
@@ -306,7 +306,7 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
       <a class="btn btn-ghost" href="#about"><span class="en">What is ViceM?</span><span class="fr">C'est quoi ViceM ?</span></a>
     </div>
     <p class="meta"><span class="en">Windows 10 / 11 (64-bit) · 6.5 MB · Free</span><span class="fr">Windows 10 / 11 (64 bits) · 6.5 MB · Gratuit</span><span id="dlc" style="display:none"> · <b id="dlcn"></b> <span class="en">downloads</span><span class="fr">téléchargements</span></span></p>
-    <p class="verify"><span class="en">SHA-256 of v0.8:</span><span class="fr">SHA-256 de la v0.8 :</span> <code>88dd4536dc2ac78ee01a63b79d6ace80a8bdfadc22567062eafb0804e6f56e8a</code></p>
+    <p class="verify"><span class="en">SHA-256 of v0.9:</span><span class="fr">SHA-256 de la v0.9 :</span> <code>fa7c7a68dc9a1bb74a87574fabfacd05c01530d2c86e15eb5adca1a9cf16c7a7</code></p>
     <div class="shot"><img alt="ViceM" data-alt-en="The ViceM home screen" data-alt-fr="L'écran d'accueil de ViceM" src="/assets/shot-home.06c7fd0f62.jpg"></div>
   </div>
 
@@ -317,15 +317,19 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     <div class="about">
       <div class="panel">
         <p class="en">ViceM is a free server browser app for Grand Theft Auto VI: one place to find roleplay and community servers, keep your favorites and history, and join with a click.</p>
-        <p class="en">GTA VI is not available on PC yet, so there are no live servers today. ViceM is being built and polished now, so it is ready as soon as servers can exist.</p>
+        <p class="en">Some GTA VI builds are available, but there are no live servers yet. ViceM is being built and polished now, so it is ready as soon as servers can exist.</p>
         <p class="fr">ViceM est une application gratuite de navigateur de serveurs pour Grand Theft Auto VI : un seul endroit pour trouver des serveurs de roleplay et de communauté, garder tes favoris et ton historique, et rejoindre en un clic.</p>
-        <p class="fr">GTA VI n'est pas encore disponible sur PC, donc il n'y a aucun serveur en ligne aujourd'hui. ViceM se construit et se peaufine dès maintenant pour être prêt dès que des serveurs pourront exister.</p>
+        <p class="fr">Certaines versions de GTA VI sont disponibles, mais il n'y a pas encore de serveurs en ligne. ViceM se construit et se peaufine dès maintenant pour être prêt dès que des serveurs pourront exister.</p>
+        <div class="avnote">
+          <b><span class="en">About unofficial GTA VI builds</span><span class="fr">À propos des versions non officielles de GTA VI</span></b>
+          <span class="en">Even though some GTA VI builds are available, we do not recommend downloading them. ViceM is not responsible for any inconvenience, virus or damage caused by these unofficial builds. We also don't think any GTA VI server will be using these builds yet.</span><span class="fr">Même si certaines versions de GTA VI sont disponibles, nous ne recommandons pas de les télécharger. ViceM n'est pas responsable des inconvénients, virus ou dommages causés par ces versions non officielles. Nous ne pensons pas non plus qu'il y aura déjà des serveurs GTA VI qui utiliseront ces versions.</span>
+        </div>
       </div>
       <div class="panel now">
         <h3><span class="en">Where things stand</span><span class="fr">Où on en est</span></h3>
         <ul>
           <li><span class="en"><b>The app works.</b> You can install it, explore every screen and set it up.</span><span class="fr"><b>L'application fonctionne.</b> Tu peux l'installer, explorer tous les écrans et le configurer.</span></li>
-          <li><span class="en"><b>No live servers yet.</b> The server list stays empty until GTA VI is on PC.</span><span class="fr"><b>Pas encore de serveurs.</b> La liste reste vide tant que GTA VI n'est pas sur PC.</span></li>
+          <li><span class="en"><b>No live servers yet.</b> The server list stays empty until servers exist.</span><span class="fr"><b>Pas encore de serveurs.</b> La liste reste vide tant qu'il n'y a pas de serveurs.</span></li>
           <li><span class="en"><b>Accounts later.</b> Rockstar Games account linking arrives with the game.</span><span class="fr"><b>Comptes plus tard.</b> La liaison du compte Rockstar Games arrive avec le jeu.</span></li>
         </ul>
       </div>
@@ -374,7 +378,15 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     <h2 class="title"><span class="en">What's new</span><span class="fr">Quoi de neuf</span></h2>
     <div class="notes">
       <article class="panel note">
-        <header><span class="ver">v0.8</span><span class="badge"><span class="en">Latest</span><span class="fr">Dernière</span></span></header>
+        <header><span class="ver">v0.9</span><span class="badge"><span class="en">Latest</span><span class="fr">Dernière</span></span></header>
+        <ul>
+          <li><span class="en">New: you can now add several GTA VI builds in Settings &gt; Game and choose which one launches. ViceM lists the .exe files it finds in the folder, and you pick the right one (not every build uses gtavi.exe)</span><span class="fr">Nouveau : tu peux maintenant ajouter plusieurs builds de GTA VI dans Paramètres &gt; Jeu et choisir lequel se lance. ViceM liste les fichiers .exe trouvés dans le dossier, et tu choisis le bon (les builds n’utilisent pas tous gtavi.exe)</span></li>
+          <li><span class="en">Choosing the GTA VI folder is unlocked, including on the welcome screen. Your previous folder becomes "Build 1"</span><span class="fr">Le choix du dossier de GTA VI est débloqué, y compris sur l’écran de bienvenue. Ton ancien dossier devient « Build 1 »</span></li>
+          <li><span class="en">The text at the top now says: "Some GTA VI builds are available (be careful)"</span><span class="fr">Le texte en haut indique maintenant : « Certaines versions de GTA VI sont disponibles (fais attention) »</span></li>
+        </ul>
+      </article>
+      <article class="panel note">
+        <header><span class="ver">v0.8</span></header>
         <ul>
           <li><span class="en">New: a warning appears when you give an action a key that another action already uses. The two actions swap their keys, and the changed row is highlighted</span><span class="fr">Nouveau : un avertissement s’affiche quand tu donnes à une action une touche déjà utilisée par une autre. Les deux actions échangent leurs touches, et la ligne touchée est mise en évidence</span></li>
           <li><span class="en">New: "Copy logs" button in Settings &gt; About. It copies technical details and recent errors to paste in a message to support@vicem.ca. No name, game folder or account is included</span><span class="fr">Nouveau : bouton « Copier les journaux » dans Paramètres &gt; À propos. Il copie des détails techniques et les erreurs récentes à coller dans un message à support@vicem.ca. Aucun nom, dossier de jeu ni compte n’est inclus</span></li>
@@ -453,7 +465,7 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     <h2 class="title"><span class="en">Where ViceM is going</span><span class="fr">La suite pour ViceM</span></h2>
     <div class="steps">
       <div class="panel step"><h3><span class="en">Polish the app</span><span class="fr">Peaufiner l'application</span></h3><p><span class="en">Adjusting and fixing any bugs found in the app.</span><span class="fr">Ajuster et corriger les bogues trouvés dans l'application.</span></p></div>
-      <div class="panel step"><h3><span class="en">Wait for GTA VI</span><span class="fr">Attendre GTA VI</span></h3><p><span class="en">Waiting for GTA VI to drop on PC.</span><span class="fr">Attendre la sortie de GTA VI sur PC.</span></p></div>
+      <div class="panel step"><h3><span class="en">Try it with GTA VI builds</span><span class="fr">Essayer avec des builds de GTA VI</span></h3><p><span class="en">Testing ViceM with the GTA VI builds that are available.</span><span class="fr">Tester ViceM avec les builds de GTA VI qui sont disponibles.</span></p></div>
       <div class="panel step"><h3><span class="en">Wire in the servers</span><span class="fr">Brancher les serveurs</span></h3><p><span class="en">Wiring servers into the app, and account linking with the game.</span><span class="fr">Brancher les serveurs dans l'application, et la liaison des comptes avec le jeu.</span></p></div>
     </div>
   </div></section>
@@ -490,7 +502,7 @@ footer .qc { margin-top: 4px; font-size: 12px; opacity: .85; }
     <div class="eyebrow">FAQ</div>
     <h2 class="title"><span class="en">Questions</span><span class="fr">Questions fréquentes</span></h2>
     <div class="faq">
-      <details class="panel"><summary><span class="en">Is ViceM free?</span><span class="fr">ViceM est-il gratuit ?</span></summary><p><span class="en">Yes, ViceM is free to download and use.</span><span class="fr">Oui, ViceM est gratuit à télécharger et à utiliser.</span></p></details>
+      <details class="panel"><summary><span class="en">Is ViceM free?</span><span class="fr">ViceM est-il gratuit ?</span></summary><p><span class="en">Yes, ViceM is free to download and use and will stay free forever!</span><span class="fr">Oui, ViceM est gratuit à télécharger et à utiliser, et le restera pour toujours !</span></p></details>
       <details class="panel"><summary><span class="en">Where do donations go?</span><span class="fr">Où vont les dons ?</span></summary><p><span class="en">ViceM is made by two people. We can cover the costs ourselves, but your help is hugely appreciated. It pays for what it costs to run and improve ViceM: the vicem.ca domain name (about $20 a year), code signing so Windows and antivirus programs trust the app (about $10 USD a month), and upgrades to our online services such as Workers, the database and APIs (about $5 to $25 USD a month as the site grows). In total, expect roughly $150 to $400 a year while ViceM stays small. If ViceM takes off, costs can climb much higher. The total received is shown on this page. Thank you for helping ViceM grow.</span><span class="fr">ViceM est fait par deux personnes. Nous pouvons couvrir les frais nous-mêmes, mais ton aide est énormément appréciée. Elle sert à payer ce que ViceM coûte à faire tourner et à améliorer : le nom de domaine vicem.ca (environ 20 $ par an), la signature du code pour que Windows et les antivirus fassent confiance à l'application (environ 10 $ US par mois), et les mises à niveau de nos services en ligne comme Workers, la base de données et les API (environ 5 à 25 $ US par mois quand le site grossit). Au total, compte environ 150 à 400 $ par an tant que ViceM reste petit. Si ViceM explose en popularité, les frais peuvent grimper beaucoup plus haut. Le total reçu est affiché sur cette page. Merci de nous aider à faire grandir ViceM.</span></p></details>
       <details class="panel"><summary><span class="en">Why does Windows warn me when I install it?</span><span class="fr">Pourquoi Windows m'avertit-il à l'installation ?</span></summary><p><span class="en">ViceM is a new app and its installer is not code-signed yet, so SmartScreen shows a warning for unknown publishers. Click "More info", then "Run anyway".</span><span class="fr">ViceM est une nouvelle application et son installateur n'est pas encore signé, donc SmartScreen affiche un avertissement pour les éditeurs inconnus. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></p></details>
       <details class="panel"><summary><span class="en">How do I uninstall ViceM?</span><span class="fr">Comment désinstaller ViceM ?</span></summary><p><span class="en">Open Windows Settings, go to Apps, then Installed apps, find ViceM and click Uninstall. This removes the app, its Start menu shortcut and the "start with Windows" entry. Small settings files may stay in %APPDATA%\ViceM; delete that folder if you want to remove them too. You can reinstall ViceM at any time from this page.</span><span class="fr">Ouvre les Paramètres de Windows, va dans Applications, puis Applications installées, trouve ViceM et clique sur Désinstaller. Ça retire l'application, son raccourci du menu Démarrer et l'entrée « démarrer avec Windows ». De petits fichiers de réglages peuvent rester dans %APPDATA%\ViceM ; supprime ce dossier si tu veux les retirer aussi. Tu peux réinstaller ViceM à tout moment depuis cette page.</span></p></details>
@@ -677,13 +689,13 @@ var Music = (function () {
     <p><span class="en">Click <b>More info</b>, then <b>Run anyway</b>.</span><span class="fr">Clique sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</span></p>
     <div class="avnote">
       <b><span class="en">Antivirus notice</span><span class="fr">Avis antivirus</span></b>
-      <span class="en">On VirusTotal, 1 of 68 engines (ClamAV) flags the installer with a generic name (“ChaosBotDLL”). The other 67, including Microsoft Defender, find nothing. We believe it is a false positive, most likely because ViceM is new and not code-signed yet, and we have sent it to ClamAV for review. So far, no one who installed ViceM has reported any problem.</span><span class="fr">Sur VirusTotal, 1 moteur sur 68 (ClamAV) signale l'installateur sous un nom générique (« ChaosBotDLL »). Les 67 autres, dont Microsoft Defender, ne trouvent rien. Nous pensons qu'il s'agit d'un faux positif, probablement parce que ViceM est nouveau et pas encore signé, et nous l'avons envoyé à ClamAV pour vérification. Jusqu'ici, personne ayant installé ViceM n'a signalé de problème.</span>
+      <span class="en">On VirusTotal, our installer is flagged by 0 of 69 engines in our latest scans. ClamAV, which flagged an earlier build by mistake, no longer flags ViceM, and we have checked this several times. The app file on its own is still flagged by two engines that use machine-learning estimates (SecureAge and Trapmine). That is most likely because ViceM isn't code-signed yet, and we expect it to stop once it is. So far, no one who installed ViceM has reported any problem.</span><span class="fr">Sur VirusTotal, notre installateur est signalé par 0 moteur sur 69 dans nos derniers scans. ClamAV, qui avait signalé une ancienne version par erreur, ne signale plus ViceM, et nous l'avons vérifié plusieurs fois. Le fichier de l'application seul est encore signalé par deux moteurs qui utilisent des estimations d'apprentissage automatique (SecureAge et Trapmine). C'est très probablement parce que ViceM n'est pas encore signé, et nous nous attendons à ce que ça cesse une fois qu'il le sera. Jusqu'ici, personne ayant installé ViceM n'a signalé de problème.</span>
     </div>
     <div class="row">
-      <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.8</span><span class="fr">Télécharger ViceM v0.8</span></a>
+      <a class="btn btn-primary" id="dlpopGo" href="/download"><span class="en">Download ViceM v0.9</span><span class="fr">Télécharger ViceM v0.9</span></a>
       <button class="btn btn-ghost" id="dlpopNo" type="button"><span class="en">Cancel</span><span class="fr">Annuler</span></button>
     </div>
-    <div class="dmeta">v0.8 · 6.5 MB · Windows 10 / 11</div>
+    <div class="dmeta">v0.9 · 6.5 MB · Windows 10 / 11</div>
     <p class="dcontact"><span class="en">For any question, write to <b>support@vicem.ca</b>.</span><span class="fr">Pour toute question, écris à <b>support@vicem.ca</b>.</span></p>
     </div>
   </div>
